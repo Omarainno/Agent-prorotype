@@ -1,0 +1,20 @@
+test_bad_thresholds_rejected (test_authorization.AuthorizationTests.test_bad_thresholds_rejected) ... ok
+test_compromise_contained (test_authorization.AuthorizationTests.test_compromise_contained) ... ok
+test_every_mandatory_gate_overrides_zero_risk (test_authorization.AuthorizationTests.test_every_mandatory_gate_overrides_zero_risk) ... ok
+test_expired_capability_denied (test_authorization.AuthorizationTests.test_expired_capability_denied) ... ok
+test_high_risk_contain (test_authorization.AuthorizationTests.test_high_risk_contain) ... ok
+test_incomplete_risk_review (test_authorization.AuthorizationTests.test_incomplete_risk_review) ... ok
+test_invalid_identity_denied_even_zero_risk (test_authorization.AuthorizationTests.test_invalid_identity_denied_even_zero_risk) ... ok
+test_invalid_weights_rejected (test_authorization.AuthorizationTests.test_invalid_weights_rejected) ... ok
+test_low_risk_permit (test_authorization.AuthorizationTests.test_low_risk_permit) ... ok
+test_medium_risk_restrict (test_authorization.AuthorizationTests.test_medium_risk_restrict) ... ok
+test_replay_denied (test_authorization.AuthorizationTests.test_replay_denied) ... ok
+test_revoked_capability_denied (test_authorization.AuthorizationTests.test_revoked_capability_denied) ... ok
+test_risk_factors_out_of_range_go_to_review (test_authorization.AuthorizationTests.test_risk_factors_out_of_range_go_to_review) ... ok
+test_scope_denied_even_zero_risk (test_authorization.AuthorizationTests.test_scope_denied_even_zero_risk) ... ok
+test_weights_must_sum_to_one (test_authorization.AuthorizationTests.test_weights_must_sum_to_one) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK

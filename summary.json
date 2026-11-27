@@ -1,0 +1,19 @@
+{
+  "scenario_count": 20,
+  "matched_expected": 20,
+  "all_scenarios_match": true,
+  "mandatory_gate_invariant_checks": 6,
+  "mandatory_gate_failure_scenarios": 13,
+  "mandatory_gate_failures_denied_across_sensitivity_runs": 234,
+  "sensitivity_configurations": 18,
+  "risk_only_outcomes_for_gate_failure_scenarios": {
+    "DENY_CONTAIN": 1,
+    "RESTRICT_ESCALATE": 12
+  },
+  "baseline_decision_counts": {
+    "DENY": 13,
+    "DENY_CONTAIN": 3,
+    "RESTRICT_ESCALATE": 4
+  },
+  "note": "Deterministic synthetic policy test vectors; not real-world attack experiments."
+}
